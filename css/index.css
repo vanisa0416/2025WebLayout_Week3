@@ -1,0 +1,75 @@
+body {
+    font-weight: 400;
+}
+
+a {
+    color: var(--primary-400);
+    text-underline-offset: 4px;
+    display: block;
+}
+
+.h5 {
+    /* font-size: 20px;
+    line-height: 1.2;
+    font-weight: 700; */
+    color: var(--primary-400);
+}
+
+
+.container {
+    width: 856px;
+    margin: 0 auto;
+}
+
+.header {
+    height: 400px;
+    background-image: url("../images/hero.png");
+    background-repeat: no-repeat;
+    background-size: cover;  /* 讓背景圖填滿整個區塊 */
+    text-align: center;
+    padding: 151px 0;
+}
+
+.intro {
+    background-color: var(--primary-100);
+    text-align: center;
+    border-radius: 12px;
+}
+
+
+/* 品牌簡介 */
+.about img {
+    width: 1076px;
+    margin-left: -110px;
+    margin-right: -110px;
+}
+
+
+/* 品牌歷程 */
+.history-list {
+    list-style-type: disc;     /* 清單的圓點樣式 */
+    padding-left: 24px;
+}
+
+.history {
+    padding-left: 8px;
+    border-left: 1px solid var(--neutral-900);
+}
+
+
+/* 品牌理念 */
+.idea {
+    border-left: 3px solid var(--neutral-300);
+    padding-left: 12px;
+}
+
+/* 品牌小故事的箭頭 */
+.bi {
+    vertical-align: bottom;
+}
+
+.footer {
+    background-color: var(--neutral-100);
+    color: var(--neutral-600);
+    text-align: center;
+}
