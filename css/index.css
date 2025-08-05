@@ -2,8 +2,9 @@ body {
     font-weight: 400;
 }
 
-a {
+.story a {
     color: var(--primary-400);
+    text-decoration: underline;
     text-underline-offset: 4px;
     display: block;
 }
@@ -20,6 +21,10 @@ a {
     width: 856px;
     margin: 0 auto;
 }
+
+/* nav.container {
+    width: 1296px;
+} */
 
 .header {
     height: 400px;
@@ -72,4 +77,15 @@ a {
     background-color: var(--neutral-100);
     color: var(--neutral-600);
     text-align: center;
+}
+
+
+
+
+@media (max-width: 375px) {
+
+    .container {
+        width: 351px;
+        margin: 0 auto;
+    }
 }

@@ -10,20 +10,21 @@
 </head>
 <body>
     <!-- 導覽列 -->
-    <nav class="container py-16 align-center d-flex justify-between">
+    <nav class="container py-16 align-center d-flex">
+
+        <a class="mr-48" href="#">
+            <img src="./images/Logo.svg" alt="Logo">
+        </a>
+
         <ul class="d-flex align-center">
-            <li class="mr-48">
-                <a href="#">
-                    <img src="./images/Logo.svg" alt="Logo">
-                </a>
-            </li>
             <li class="mr-40">
                 <a class="py-12" href="product_list.html">商品列表</a>
             </li>
             <li>
-                <a class="py-12" href="#">品牌故事</a></li>
+                <a class="py-12" href="index.html">品牌故事</a></li>
         </ul>
-        <a class="p-12" href="#"><i class="bi bi-person"></i></a>
+        <a class="p-12 ml-auto" href="#"><i class="bi bi-person"></i></a>
+
     </nav>
 
     <!-- main --> 
@@ -32,8 +33,8 @@
         <!-- 麵包屑 -->
         <nav class="mb-24">
             <ol class="d-flex">
-                <li class="breadcrumb"><a class="font-n600" href="#">首頁</a></li>
-                <li class="breadcrumb"><a href="#">所有商品</a></li>
+                <li class="breadcrumb"><a class="font-n600" href="index.html">首頁</a></li>
+                <li class="breadcrumb">所有商品</li>
             </ol>
         </nav>
         
@@ -48,10 +49,10 @@
             <div class="col-2">
                 <ul class="category">
                     <li class="py-12 mb-16 active">所有商品</li>
-                    <li class="py-12 mb-16">慢跑鞋</li>
-                    <li class="py-12 mb-16">滑板鞋</li>
-                    <li class="py-12 mb-16">厚底鞋</li>
-                    <li class="py-12">限定 / 聯名企劃</li>
+                    <a href="#"><li class="py-12 mb-16">慢跑鞋</li></a>
+                    <a href="#"><li class="py-12 mb-16">滑板鞋</li></a>
+                    <a href="#"><li class="py-12 mb-16">厚底鞋</li></a>
+                    <a href="#"><li class="py-12">限定 / 聯名企劃</li></a>
                 </ul>   
             </div>
 
@@ -165,10 +166,10 @@
         <div class="container">
             <!-- 導覽列 -->
             <nav class="d-flex justify-between">
-                <a href="#"><img src="./images/Logo.svg" alt="logo"></a>
+                <a href="index.html"><img src="./images/Logo.svg" alt="logo"></a>
                 <ul class="d-flex mb-24">
                     <li class="py-12 mr-40"><a href="#">商品列表</a></li>
-                    <li class="py-12"><a href="#">品牌故事</a></li>
+                    <li class="py-12"><a href="index.html">品牌故事</a></li>
                 </ul>
             </nav>
 

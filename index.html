@@ -10,21 +10,22 @@
 </head>
 <body>
 
-        <!-- 導覽列 -->
-    <nav class="py-16 mx-312 align-center d-flex justify-between">
+    <!-- 導覽列 -->
+    <nav class="container py-16 align-center d-flex">
+
+        <a class="mr-48" href="#">
+            <img src="./images/Logo.svg" alt="Logo">
+        </a>
+
         <ul class="d-flex align-center">
-            <li class="mr-48">
-                <a href="#">
-                    <img src="./images/Logo.svg" alt="Logo">
-                </a>
-            </li>
             <li class="mr-40">
                 <a class="py-12" href="product_list.html">商品列表</a>
             </li>
             <li>
-                <a class="py-12" href="#">品牌故事</a></li>
+                <a class="py-12" href="index.html">品牌故事</a></li>
         </ul>
-        <a class="p-12" href="#"><i class="bi bi-person"></i></a>
+        <a class="p-12 ml-auto" href="#"><i class="bi bi-person"></i></a>
+
     </nav>
     
     <header class="header">
@@ -66,7 +67,7 @@
             </ul>
         </div>
 
-        <div class="section-border pb-48">
+        <div class="story section-border pb-48">
             <h2 class="h4 mb-24">品牌小故事</h2>
             <a class="py-8" href="#"><i class="bi bi-arrow-up-right pr-8"></i>創辦人筆記：我們為什麼想做鞋？</a>
             <a class="py-8" href="#"><i class="bi bi-arrow-up-right pr-8"></i>穿上 URBNSTEP 的他們</a>
@@ -83,23 +84,20 @@
     
     <!-- footer -->
     <footer class="bg-n100 py-64">
-        <div class="mx-312">
-            <!-- 導覽列 -->
-            <nav class="d-flex justify-between">
-                <a href="#"><img src="./images/Logo.svg" alt="logo"></a>
-                <ul class="d-flex mb-24">
-                    <li class="py-12 mr-40"><a href="#">商品列表</a></li>
-                    <li class="py-12"><a href="#">品牌故事</a></li>
-                </ul>
-            </nav>
-
-            <!-- copyright -->
-            <div class="pt-32 d-flex d-column align-center copyright-border">
-                <p class="font-sm font-n600 pb-4">Copyright ©2025 URBNSTYLE</p>
-                <p class="font-sm font-n600">All Rights Reserved.</p> 
-            </div>
+        <!-- 導覽列 -->
+        <nav class="container d-flex justify-between section-border">
+            <a href="index.html"><img src="./images/Logo.svg" alt="logo"></a>
+            <ul class="d-flex mb-24">
+                <li class="py-12 mr-40"><a href="#">商品列表</a></li>
+                <li class="py-12"><a href="index.html">品牌故事</a></li>
+            </ul>
+        </nav>
+        <!-- copyright -->
+        <div class="pt-32 d-flex d-column align-center">
+            <p class="font-sm font-n600 pb-4">Copyright ©2025 URBNSTYLE</p>
+            <p class="font-sm font-n600">All Rights Reserved.</p> 
         </div>
-    </footer>
 
+    </footer>
 </body>
 </html>
